@@ -105,22 +105,21 @@ Builder relayer env vars:
 - `KUEST_BUILDER_API_KEY`, `KUEST_BUILDER_SECRET`, `KUEST_BUILDER_PASSPHRASE`
 
 ## SDK and package mapping
-### Rust
-- Crate: https://crates.io/crates/kuest-client-sdk
-- Install: `cargo add kuest-client-sdk`
-- Imports: `polymarket_client_sdk` -> `kuest_client_sdk`
-
-### Python (pip)
-- PyPI: https://pypi.org/project/kuest-py-clob-client/
-- Install: `pip install kuest-py-clob-client`
-- Related packages: `kuest-py-order-utils`, `kuest-py-builder-relayer-client`, `kuest-py-builder-signing-sdk`, and `kuest-py-eip712-structs`.
-
-See `mapping.json` for the full package and import mapping.
-
 ### TypeScript
-- CLOB: `@polymarket/clob-client` -> `@kuest/clob-client`
-- Builder signing: `@polymarket/builder-signing-sdk` -> `@kuest/builder-signing-sdk`
-- Builder relayer: `@polymarket/builder-relayer-client` -> `@kuest/builder-relayer-client`
+- Install: `npm install @kuest/sdk`
+- Package: [`@kuest/sdk`](https://www.npmjs.com/package/@kuest/sdk)
+
+### Python
+- Install: `pip install kuest-sdk`
+- Package: [`kuest-sdk`](https://pypi.org/project/kuest-sdk/)
+- Import: `market_sdk`
+
+Both SDKs cover market data, CLOB orders, and Deposit Wallet relayer actions. Adapt client setup and calls to the unified SDK rather than just renaming imports.
+
+### Rust
+- Install: `cargo add kuest-client-sdk`
+- Crate: [`kuest-client-sdk`](https://crates.io/crates/kuest-client-sdk)
+- Imports: `polymarket_client_sdk_v2` -> `kuest_client_sdk`
 
 ### Deposit Wallet relayer
 - Derive `walletId` as `bytes32(uint256(uint160(owner)))`, then call `predictWalletAddress(bytes32 walletId)`.

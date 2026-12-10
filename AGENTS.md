@@ -23,15 +23,11 @@ Required migration rules:
 - Do not keep `Polymarket CTF Exchange` when building Kuest order signatures.
 
 SDK/package mapping:
-- Rust crate: `polymarket-client-sdk` -> `kuest-client-sdk`
-- Rust import: `polymarket_client_sdk` -> `kuest_client_sdk`
-- Python package: `py-clob-client` -> `kuest-py-clob-client`
-- Python package: `py-order-utils` -> `kuest-py-order-utils`
-- Python package: `py-builder-signing-sdk` -> `kuest-py-builder-signing-sdk`
-- Python package: `py-builder-relayer-client` -> `kuest-py-builder-relayer-client`
-- Python package: `py-eip712-structs` -> `kuest-py-eip712-structs`
-- Python import rename required: `poly_eip712_structs` -> `kuest_eip712_structs`
-- Python imports unchanged: `py_clob_client`, `py_order_utils`, `py_builder_signing_sdk`
+- TypeScript: use the unified `@kuest/sdk` package.
+- Python: use the unified `kuest-sdk` package and import `market_sdk`.
+- Rust crate: `polymarket_client_sdk_v2` -> `kuest-client-sdk`
+- Rust import: `polymarket_client_sdk_v2` -> `kuest_client_sdk`
+- Adapt TypeScript and Python client setup and calls to the unified SDK; package mappings are not automatic import replacements.
 
 Network rules:
 - Kuest runs on Polygon Mainnet, chainId `137`

@@ -9,9 +9,9 @@
 Migrating Polymarket bots to Kuest requires endpoint, authentication, network,
 and V2 signed-order changes.
 
-- TypeScript SDK: `@kuest/clob-client`
+- TypeScript SDK: [`@kuest/sdk`](https://www.npmjs.com/package/@kuest/sdk)
 - Rust SDK: https://crates.io/crates/kuest-client-sdk
-- Python SDK: https://pypi.org/project/kuest-py-clob-client/
+- Python SDK: [`kuest-sdk`](https://pypi.org/project/kuest-sdk/)
 
 ## What's here
 - [`MIGRATION.md`](./MIGRATION.md) — step-by-step migration guide for humans.

@@ -139,40 +139,28 @@
   "sdk": {
     "rust": {
       "cargo": {
-        "polymarket-client-sdk": "kuest-client-sdk"
+        "polymarket_client_sdk_v2": "kuest-client-sdk"
       },
       "imports": {
-        "polymarket_client_sdk": "kuest_client_sdk"
+        "polymarket_client_sdk_v2": "kuest_client_sdk"
       }
     },
     "python": {
       "packages": {
-        "py-clob-client": "kuest-py-clob-client",
-        "py-order-utils": "kuest-py-order-utils",
-        "py-builder-signing-sdk": "kuest-py-builder-signing-sdk",
-        "py-eip712-structs": "kuest-py-eip712-structs",
-        "py-clob-client-v2": "kuest-py-clob-client",
-        "py-builder-relayer-client": "kuest-py-builder-relayer-client"
+        "polymarket-client": "kuest-sdk",
+        "py-clob-client": "kuest-sdk",
+        "py-clob-client-v2": "kuest-sdk"
       },
-      "imports": {
-        "poly_eip712_structs": "kuest_eip712_structs",
-        "py_clob_client_v2": "py_clob_client",
-        "py_builder_relayer_client": "py_builder_relayer_client"
-      },
-      "unchanged_imports": [
-        "py_clob_client",
-        "py_order_utils",
-        "py_builder_signing_sdk",
-        "py_builder_relayer_client"
-      ]
+      "target_import": "market_sdk",
+      "requires_client_adaptation": true
     },
     "typescript": {
       "packages": {
-        "@polymarket/clob-client": "@kuest/clob-client",
-        "@polymarket/clob-client-v2": "@kuest/clob-client",
-        "@polymarket/builder-relayer-client": "@kuest/builder-relayer-client",
-        "@polymarket/builder-signing-sdk": "@kuest/builder-signing-sdk"
-      }
+        "@polymarket/client": "@kuest/sdk",
+        "@polymarket/clob-client": "@kuest/sdk",
+        "@polymarket/clob-client-v2": "@kuest/sdk"
+      },
+      "requires_client_adaptation": true
     }
   },
   "slug_migrations": {
